@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"citadels"},{"l":"citadels.abilities"},{"l":"citadels.commands"},{"l":"citadels.model"}];updateSearchResults();
